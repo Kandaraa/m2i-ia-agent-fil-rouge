@@ -1,0 +1,22 @@
+mois,region,produit,responsable,ca_ht_eur,cout_direct_eur,marge_eur,taux_marge_pct,remise_moy_pct,nb_clients,taux_churn_pct,commentaire
+2026-07,Ile-de-France,NovaCloud Enterprise,Camille Laurent,142000,56800,85200,60.0,8.0,24,1.8,Renouvellements conformes aux objectifs
+2026-07,Ile-de-France,NovaAI Copilot,Camille Laurent,68000,23800,44200,65.0,6.5,19,1.2,Forte traction sur les comptes mid-market
+2026-07,Ile-de-France,NovaSecure Shield,Camille Laurent,51000,21420,29580,58.0,7.0,15,2.0,Demande stable liee a NIS2
+2026-07,Auvergne-Rhone-Alpes,NovaCloud Enterprise,Marc Delacroix,96000,40320,55680,58.0,9.5,18,2.5,Activite nominale
+2026-07,Auvergne-Rhone-Alpes,NovaAI Copilot,Marc Delacroix,34000,12920,21080,62.0,8.0,10,1.9,Premiers deploiements pilotes
+2026-07,Occitanie,NovaCloud Enterprise,Sonia Benali,74000,29600,44400,60.0,7.5,14,1.5,Bon taux d adoption
+2026-07,Nouvelle-Aquitaine,NovaSecure Shield,Thomas Girard,43000,18060,24940,58.0,6.0,11,1.4,Performance reguliere
+2026-08,Ile-de-France,NovaCloud Enterprise,Camille Laurent,138000,55200,82800,60.0,8.5,24,1.9,Legere saisonnalite estivale
+2026-08,Ile-de-France,NovaAI Copilot,Camille Laurent,89000,30260,58740,66.0,7.0,25,1.1,Croissance +30.9% M/M apres webinaire IA
+2026-08,Ile-de-France,NovaSecure Shield,Camille Laurent,49500,20790,28710,58.0,7.0,15,1.8,Stable
+2026-08,Auvergne-Rhone-Alpes,NovaCloud Enterprise,Marc Delacroix,88000,41360,46640,53.0,14.5,17,4.2,Tensions support P1 sur 2 comptes industriels
+2026-08,Auvergne-Rhone-Alpes,NovaAI Copilot,Marc Delacroix,39000,14820,24180,62.0,9.0,12,2.0,Progression moderee
+2026-08,Occitanie,NovaCloud Enterprise,Sonia Benali,79000,30810,48190,61.0,7.0,15,1.3,Signature nouveau compte secteur energie
+2026-08,Nouvelle-Aquitaine,NovaSecure Shield,Thomas Girard,46000,18860,27140,59.0,6.5,12,1.2,Upsell reussi sur 2 comptes
+2026-09,Ile-de-France,NovaCloud Enterprise,Camille Laurent,156000,60840,95160,61.0,8.0,26,1.6,Reprise rentree tres dynamique
+2026-09,Ile-de-France,NovaAI Copilot,Camille Laurent,126000,41580,84420,67.0,6.0,34,0.9,Acceleration +41.6% M/M - produit phare Q3
+2026-09,Ile-de-France,NovaSecure Shield,Camille Laurent,58000,23780,34220,59.0,7.5,17,1.7,Conversion leads conformite EU AI Act
+2026-09,Auvergne-Rhone-Alpes,NovaCloud Enterprise,Marc Delacroix,71000,44020,26980,38.0,24.0,14,8.4,ANOMALIE: chute marge + churn 8.4% et remise 24% accordee sans visa DAF
+2026-09,Auvergne-Rhone-Alpes,NovaAI Copilot,Marc Delacroix,45000,16650,28350,63.0,9.5,14,2.1,Bonne adoption malgre contexte regional
+2026-09,Occitanie,NovaCloud Enterprise,Sonia Benali,86000,32680,53320,62.0,7.0,16,1.2,Meilleur mois du trimestre
+2026-09,Nouvelle-Aquitaine,NovaSecure Shield,Thomas Girard,54000,21600,32400,60.0,6.5,14,1.1,Objectif Q3 depasse de 12%
