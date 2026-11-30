@@ -43,6 +43,11 @@ from typing import List, Tuple
 
 TODO_START_RE = re.compile(r"^(\s*)#\s*<<<\s*TODO_START(?:\s*:\s*(.*))?\s*$")
 TODO_END_RE = re.compile(r"^\s*#\s*TODO_END\s*>>>\s*$")
+TRAINER_GUIDE_RE = re.compile(
+    r"\n*<!--\s*GUIDE_FORMATEUR_START\s*-->.*?<!--\s*GUIDE_FORMATEUR_END\s*-->\n*",
+    re.DOTALL,
+)
+
 
 
 def extract_stdout_preview(cell: dict, max_lines: int = 18, max_chars: int = 1200) -> str:
@@ -162,7 +167,16 @@ def convert_notebook(sol_path: Path, out_path: Path) -> dict:
                 todo_count += len(sol_blocks)
                 new_cells.append(build_helper_markdown_cell(sol_blocks, expected_output))
         else:
-            new_cells.append(cell)
+            # Supprime les blocs 'GUIDE FORMATEUR' réservés à l'animateur dans la version stagiaire
+            if cell.get("cell_type") == "markdown":
+                md_raw = "".join(cell.get("source", []))
+                md_clean = TRAINER_GUIDE_RE.sub("", md_raw).rstrip()
+                if md_clean:
+                    lines = md_clean.splitlines()
+                    cell["source"] = [l + "\n" for l in lines[:-1]] + [lines[-1]]
+                    new_cells.append(cell)
+            else:
+                new_cells.append(cell)
 
     student_nb["cells"] = new_cells
     out_path.parent.mkdir(parents=True, exist_ok=True)
